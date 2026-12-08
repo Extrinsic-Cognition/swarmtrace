@@ -1,0 +1,6 @@
+SwarmTrace — Open Traces Protocol & Privacy Membrane
+Copyright 2026 Extrinsic Cognition, Inc.
+
+Licensing split:
+- Protocol specifications (SWARMTRACE.md, SWARMTRACE2.md, specs/*): CC0-1.0 (see LICENSE-CC0).
+- Reference implementation, privacy membrane, and SDK code (membrane/*): Apache-2.0 (see LICENSE).
