@@ -1,0 +1,15 @@
+when:
+  - event: ["push", "pull_request"]
+    branch: ["main"]
+
+dependencies:
+  nixpkgs:
+    - rustc
+    - cargo
+    - nodejs_22
+
+steps:
+  - name: Run privacy membrane tests
+    command: node --test membrane/swarmtrace-sanitize.test.mjs membrane/swarmtrace-offer/offer.test.mjs
+  - name: Run Rust node tests
+    command: cargo test --manifest-path node/Cargo.toml
